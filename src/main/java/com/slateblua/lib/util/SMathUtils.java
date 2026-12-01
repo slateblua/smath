@@ -1,7 +1,7 @@
-package com.slateblua.util;
+package com.slateblua.lib.util;
 
-import com.slateblua.state.State;
-import com.slateblua.state.TransitionMatrix;
+import com.slateblua.lib.state.State;
+import com.slateblua.lib.state.TransitionMatrix;
 
 import java.util.Locale;
 import java.util.Objects;

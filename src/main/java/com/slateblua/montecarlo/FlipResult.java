@@ -1,6 +1,6 @@
 package com.slateblua.montecarlo;
 
-import com.slateblua.state.State;
+import com.slateblua.lib.state.State;
 
 import java.util.Objects;
 

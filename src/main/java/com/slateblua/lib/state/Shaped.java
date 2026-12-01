@@ -1,6 +1,6 @@
-package com.slateblua.state;
+package com.slateblua.lib.state;
 
-import com.slateblua.util.SMathUtils;
+import com.slateblua.lib.util.SMathUtils;
 
 /**
  * Common contract for multidimensional data structures with a fixed shape.

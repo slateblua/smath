@@ -1,7 +1,7 @@
 package com.slateblua.dice;
 
-import com.slateblua.state.State;
-import com.slateblua.state.TransitionMatrix;
+import com.slateblua.lib.state.State;
+import com.slateblua.lib.state.TransitionMatrix;
 
 import java.util.Objects;
 

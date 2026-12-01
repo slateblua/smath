@@ -1,9 +1,9 @@
 package com.slateblua.montecarlo;
 
-import com.slateblua.simulation.AbstractSimulation;
-import com.slateblua.simulation.KmcSimulationResult;
-import com.slateblua.state.State;
-import com.slateblua.util.SMathUtils;
+import com.slateblua.lib.simulation.AbstractSimulation;
+import com.slateblua.lib.simulation.KmcSimulationResult;
+import com.slateblua.lib.state.State;
+import com.slateblua.lib.util.SMathUtils;
 
 import java.util.Objects;
 import java.util.Random;

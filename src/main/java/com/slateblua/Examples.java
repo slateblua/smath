@@ -2,7 +2,7 @@ package com.slateblua;
 
 import com.slateblua.dice.DiceSimulation;
 import com.slateblua.montecarlo.KineticMonteCarlo;
-import com.slateblua.simulation.KmcSimulationResult;
+import com.slateblua.lib.simulation.KmcSimulationResult;
 
 import java.util.Locale;
 import java.util.Random;

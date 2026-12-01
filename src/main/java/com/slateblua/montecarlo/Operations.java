@@ -1,7 +1,7 @@
 package com.slateblua.montecarlo;
 
-import com.slateblua.state.State;
-import com.slateblua.util.SMathUtils;
+import com.slateblua.lib.state.State;
+import com.slateblua.lib.util.SMathUtils;
 
 import java.util.Objects;
 

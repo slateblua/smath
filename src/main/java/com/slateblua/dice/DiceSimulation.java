@@ -1,9 +1,9 @@
 package com.slateblua.dice;
 
-import com.slateblua.simulation.AbstractSimulation;
-import com.slateblua.state.State;
-import com.slateblua.state.TransitionMatrix;
-import com.slateblua.util.SMathUtils;
+import com.slateblua.lib.simulation.AbstractSimulation;
+import com.slateblua.lib.state.State;
+import com.slateblua.lib.state.TransitionMatrix;
+import com.slateblua.lib.util.SMathUtils;
 
 /**
  * Markov chain model of the 100-square dice game
